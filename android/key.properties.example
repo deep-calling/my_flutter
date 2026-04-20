@@ -1,0 +1,5 @@
+# 复制为 key.properties(已 .gitignore),填入本地 keystore 信息;CI 由 build.yml 在 workflow 里生成
+storeFile=upload-keystore.jks
+storePassword=CHANGE_ME
+keyAlias=upload
+keyPassword=CHANGE_ME
